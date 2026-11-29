@@ -33,3 +33,6 @@ assert len(df) == 6745
 
 print(df.groupby(['time_slot', 'pickup_point', 'status']).size().unstack(fill_value=0))
 df.to_csv('stg_requests.csv', index=False)
+
+df['unmet'] = df['status'] != 'Trip Completed'
+print(df.groupby('hour')['unmet'].sum().sort_values(ascending=False).head(8))
