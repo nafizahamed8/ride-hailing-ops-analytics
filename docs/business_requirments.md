@@ -23,4 +23,4 @@ The completion rate is similar, but the failures differ: No Cars Available domin
 - These two segments hold 67.2% of all unmet requests (2,632 of 3,914) but only 51.5% of all requests.
 
 **5. Are cancellations concentrated in a small group of drivers?**
-To be answered with SQL.
+No. The 300 drivers with assigned requests were split into ten equal groups by number of cancellations. The top 30 drivers account for 19.1% of the 1,264 cancellations, and the top 60 for 33.8%. A simulation in which every assigned request has the same 30.9% chance of cancellation gives a top-group share of 19.2% (5th to 95th percentile: 18.3% to 20.2%), almost the same as the observed value, so the spread across drivers looks like chance. Cancellations are tied to time and place (City, morning rush), not to particular drivers. Limitations: five days of data, about 14 assigned requests per driver, and no information on who cancelled.
